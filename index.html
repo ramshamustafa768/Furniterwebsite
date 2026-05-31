@@ -1,0 +1,1289 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Bootstrap demo</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+      *{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+ ::-webkit-scrollbar{
+    display: none;
+}
+ 
+body{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+.hero-section{
+  position: relative;
+}
+.hero-img{  overflow-x: hidden;
+}
+
+.hero-section{
+  position: relative;
+}
+.hero-img{
+
+  width: 105%;
+  height: 80vh;
+  object-fit: cover;
+  display: block;
+}
+
+.hero-box{
+  position: absolute;
+  top: 30%;
+  width: 500px;
+  right: 80px;
+  background-color: #f3e5c8;
+  padding: 25px;
+  border-radius: 15px;
+} 
+.CAROUSAL {
+  max-width: 700px;
+  padding-right: 250px;
+}
+
+.list {
+  list-style: none;
+  text-decoration: none;
+}
+
+.bottom-line{
+  border-top: 1px solid #ccc;
+  width: 1400px;  
+  margin: auto;
+  padding-top: 20px;
+}
+
+
+
+@media (max-width: 992px){
+
+  .hero-box{
+    width: 55%;
+    padding: 30px;
+  }
+
+  .hero-box h1{
+    font-size: 38px;
+  }
+  .hero-img {
+    width: 100%;
+    height: 40vh;
+
+  }
+  .card-section  {
+   flex-direction: column;
+    align-items: center;
+        gap: 2px !important;
+
+  }
+  .card-section h2 {
+    margin-top: 25px;
+    font-size: 45px;
+    font-weight: bolder;
+  }
+}
+
+
+@media (max-width:992px){
+.nav-item{
+    display:none !important;
+  }
+  .box {
+    display:none !important;
+  }
+  .room-section{
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      flex-wrap:wrap;
+  }
+
+  .CAROUSAL{
+      width:100%;
+      padding:100px;
+      margin:auto;
+  }
+
+  #carouselExampleControlsNoTouching{
+      width:100%;
+  }
+
+  .carousel-item div{
+      display:flex;
+      justify-content:center;
+      gap:10px;
+  }
+
+  .pic1{
+      width:40% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+  .pic2{
+      width:60% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+
+
+
+
+
+
+.bento{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    overflow: hidden;
+    flex-direction: column !important;
+    flex-wrap: wrap !important;
+}
+
+.inner-part{
+    width: 12000px;
+    height: 624px;
+    max-width: 100%;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+        flex-direction: column !important;
+    flex-wrap: wrap !important;
+
+}
+
+.inner-part img{
+    width: 70%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    display: block;
+        opacity: 0;
+    transform: translateY(20px);
+    animation: fadeUp 0.8s ease forwards;
+        flex-direction: column !important;
+    flex-wrap: wrap !important;
+}
+
+}
+
+
+@media (max-width:766px){
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+  }
+.list {
+  display: block;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+}
+
+
+
+@media (max-width:800px){
+
+  .D-button{
+      width:100% !important;
+      padding-left:0 !important;
+      text-align:center;
+  }
+
+  .D-button h4{
+      font-size:28px !important;
+      line-height:40px;
+  }
+
+  .D-button p{
+      font-size:16px !important;
+      width:100%;
+  }
+
+  .room-section{
+      padding:0 20px;
+      justify-content:center;
+  }
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+}
+
+@media (max-width:380px) {
+   .hero-box .bto {
+    width: 10px;
+    padding:3 ;
+}
+  .hero-box h1{
+    font-size: 18px;
+
+  }
+  .card-section img {
+    width: 105px;
+
+  }
+.card-section h2 {
+  font-size: 19px;
+}
+    .CAROUSAL{
+      width:100%;
+      padding:100px;
+      margin:auto;
+  }
+
+  #carouselExampleControlsNoTouching{
+      width:100%;
+  }
+
+  .carousel-item div{
+      display:flex;
+      justify-content:center;
+      gap:10px;
+  }
+
+
+  .pic1{
+      width:40% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+  .pic2{
+      width:60% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+}
+
+
+@media  (max-width: 517px) {
+  .box {
+    display:none !important;
+  }
+    .CAROUSAL{
+      width:100%;
+      padding:40px;
+      margin:auto;
+  }
+
+  #carouselExampleControlsNoTouching{
+      width:100%;
+  }
+
+  .carousel-item div{
+      display:flex;
+      justify-content:center;
+      gap:10px;
+  }
+
+
+  .pic1{
+      width:40% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+  .pic2{
+      width:60% !important;
+      height:250px;
+      object-fit:cover;
+  }
+    .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+  }
+.list {
+  display: block;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+
+}
+
+@media  (max-width: 290px) {
+      .CAROUSAL{
+      width:100%;
+      padding:10px;
+      margin:auto;
+  }
+
+  #carouselExampleControlsNoTouching{
+      width:100%;
+  }
+
+  .carousel-item div{
+      display:flex;
+      justify-content:center;
+      gap:10px;
+  }
+
+
+  .pic1{
+      width:40% !important;
+      height:250px;
+      object-fit:cover;
+  }
+
+  .pic2{
+      width:60% !important;
+      height:250px;
+      object-fit:cover;
+  }
+  .D-button .d-d{
+    width: 15px;
+    padding: 8px;
+  }
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+  }
+.list {
+  display: block;
+  display: flex;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+}
+
+
+   .bento{
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+    overflow: hidden;
+    background-color: none !important;
+}
+
+.inner-part{
+    width: 1129px;
+    height: 524px;
+    background: transparent !important;
+    box-shadow: none;
+    position: relative;
+    display: flex;
+    gap: 10px !important;
+    border-radius: 20px;
+    overflow: hidden;
+    box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+
+}
+
+
+.card{
+    position: absolute;
+    overflow: hidden;
+    border-radius: 16px;
+opacity: 0.9;
+  transform: scale(1) rotate(0);
+}
+
+.card img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    border-radius: 16px;
+}
+
+.card:is(:hover, :focus) {
+  transform: scale(1) rotate(5deg);
+}  
+.card1{
+    left: 0;
+    top: 0;
+    width: 176px;
+    height: 368px;
+}
+
+.card2{
+    left: 192px;
+    top: 0;
+    width: 368px;
+    height: 268px;
+}
+
+.card3{
+    left: 576px;
+    top: 0;
+    width: 176px;
+    height: 368px;
+}
+
+.card4{
+    left: 768px;
+    top: 0;
+    width: 176px;
+    height: 236px;
+}
+
+.card5{
+    left: 960px;
+    top: 0;
+    width: 176px;
+    height: 368px;
+}
+
+.card6{
+    left: 0;
+    top: 384px;
+    width: 176px;
+    height: 176px;
+}
+
+.card7{
+    left: 192px;
+    top: 314px;
+    width: 368px;
+    height: 216px;
+}
+
+.card8{
+    left: 768px;
+    top: 288px;
+    width: 176px;
+    height: 276px;
+}
+@media(max-width:1200px){
+
+    .inner-part{
+        transform: scale(0.9);
+    }
+
+    .bento{
+        height: 590px;
+    }
+}
+
+@media(max-width:992px){
+
+    .inner-part{
+        transform: scale(0.72);
+    }
+
+    .bento{
+        height: 480px;
+    }
+}
+
+@media(max-width:768px){
+
+    .inner-part{
+        transform: scale(0.56);
+    }
+
+    .bento{
+        height: 370px;
+    }
+}
+
+@media(max-width:576px){
+
+    .inner-part{
+        transform: scale(0.42);
+    }
+
+    .bento{
+        height: 280px;
+    }
+}  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+  }
+.list {
+  display: block;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+
+@media(max-width:420px){
+
+    .inner-part{
+        transform: scale(0.32);
+    }
+
+    .bento{
+        height: 220px;
+    }
+      .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+    padding-right: 0px;
+  }
+.list {
+  display: block;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+}
+
+@media (max-width:992px){
+
+    .brand-section{
+        justify-content: center;
+        height: auto;
+        gap: 30px;
+        padding: 25px 15px;
+    }
+
+    .brand-section img{
+        max-width: 90px;
+    }
+
+    .footer-container{
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .footer-container .row{
+        gap: 30px;
+    }
+
+    .footer-container h1{
+        font-size: 30px;
+    }
+
+    .footer-container h5{
+        margin-bottom: 15px;
+    }
+
+    .footer-container p{
+        font-size: 16px !important;
+    }
+
+    .footer-container .d-flex{
+        align-items: center;
+        justify-content: center;
+    }
+
+    .bottom-line{
+        display: none;
+    }
+
+    .bottom-line ul{
+        display: none;
+    }
+
+}
+
+
+
+@media (max-width:576px){
+
+    .brand-section img{
+        max-width: 70px;
+    }
+
+    .footer-container h1{
+        font-size: 26px;
+    }
+
+    .footer-container p{
+        font-size: 14px !important;
+    }
+
+    .footer-container .d-flex{
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+        .bottom-line{
+        display: none;
+    }
+
+    .bottom-line ul{
+        display: none;
+    }
+
+}
+
+@media (max-width: 992px) {
+  .hero-img {
+    width: 100% !important;
+    object-fit: cover;
+    display: block;
+  }
+
+  .hero-section {
+    margin: 0 !important;
+    padding: 0 !important;
+    width: 100% !important;
+    overflow: hidden;
+  }
+
+  .container-fluid {
+    padding-left: 0 !important;
+    padding-right: 0 !important;
+    margin-left: 0 !important;
+    margin-right: 0 !important;
+  }
+}
+
+
+@media (max-width: 992px){
+
+  .card-section{
+    flex-direction: column !important;
+    align-items: center;
+    gap: 20px !important;
+  }
+  .bottom-line{
+    display: none !important;
+  }
+}
+
+    </style>
+  </head>
+
+  <body>
+    <!-------------------------NAV Start-------------------------------------------------->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container ms-5">
+    <img src="./assets/Frame 168.png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="padding-left: 400px;">
+      <ul class="navbar-nav me-5 gap-5 mb-2 mb-lg-0" style="display: flex; align-items: end; flex-wrap: nowrap; font-size: 20px;">
+        <li class="nav-item">
+          <a class="list p-0 text-dark text-decoration-none"      href="./index.html" target="./index.html">Home</a>
+
+        </li>
+        <li class="nav-item">
+          <a  class="list p-0 text-dark text-decoration-none" href="./shop.html" target="./shop.html">Shop</a>
+        </li>
+                <li class="nav-item">
+     <a    class="list p-0 text-dark text-decoration-none"  href="./file.html" target="file.html">About</a>
+
+        </li>
+        <li class="nav-item">
+                    <a    class="list p-0 text-dark text-decoration-none"     href="./Contact.html" target="./Contact.html">Contact</a>
+
+        </li>
+
+      </ul>
+    </div>
+  </div>
+            <form class="box d-flex me-5  gap-4" role="search" style="display: flex; align-items: end; justify-items: end; font-size: 22px; ">
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-cart-arrow-down"></i>
+      </form>
+</nav>
+
+
+
+<!-------------------------NAV END--------------------------------------------------->
+<!-------------------------HERO ONE START--------------------------------------------------->
+
+<div class=" hero-section container-fluid ">
+  <img src="./assets/scandinavian-interior-mockup-wall-decal-background 1.png" 
+       alt=""
+       class="hero-img">
+<div class="hero-box animate__animated animate__pulse animate__infinite" >
+    <p>New Arrival</p>
+    <h1 style="color: #b88e2f;">Discover Our <br> New Collection</h1>
+    <p>Lorem ipsum dolor sit amet consectetur adipisicing elit.</p>
+    <button class="bto" style="padding: 15px; width: 170px; color: #21201d; background-color: #b88e2f; border: none;">BUY NOW</button>
+  </div>
+</div> <br>
+<!-------------------------HERO ONE END--------------------------------------------------->
+<!-------------------------HERO ONE START--------------------------------------------------->
+
+<div style="text-align: center;">
+  <h1>Browes The Ranges</h1>
+  <p>Lorem  odio distinctio vero quo earum sint iusto temporibus!</p>
+</div> <br>
+<!-------------------------CARD ONE START----------------------------------------------->
+
+<div class="card-section" style="display: flex; gap: 30px; align-items: center; justify-content: center;">
+  <div style="text-align: center;">
+    <img src="./assets/image 101.png" alt="">
+    <h2>Bedroom</h2>
+  </div>
+<div style="text-align: center;">
+  <img src="./assets/Image-living room.png" alt="">
+  <h2>Living</h2>
+</div>
+ <div style="text-align: center;">
+  <img src="./assets/Mask Group.png" alt="">
+  <h2>Dining</h2>
+</div>
+</div> <br>
+<!-------------------------CARD ONE END----------------------------------------------->
+<div style="display: flex; align-items: center; justify-content: center;">
+    <h1 >OUR PRODUCT</h1>
+</div>
+<!-------------------------CARD Two START----------------------------------------------->
+
+  <div style="display:flex; gap:25px; justify-content:center; flex-wrap:wrap;">
+
+    <!-- CARD 1 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/image 6.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="assets/Images (1).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -50%
+      </div>
+
+      <img src="./assets/Images (5).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Lolito</h2>
+
+        <p style="color:gray;">
+          Luxury big sofa
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 7.000.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 14.000.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#00c4a7;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        New
+      </div>
+
+      <img src="./assets/Images (3).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Respira</h2>
+
+        <p style="color:gray;">
+          Outdoor bar table and stool
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 500.000
+        </span>
+      </div>
+    </div>     
+        <!-- CARD 5 -->
+
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (2).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 6 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 7 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (4).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 8 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Mask Group.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+
+    </div>
+  </div> <br>
+<div   style="display: flex; justify-content: center; align-items: center;">
+  <button style="width: 250px; padding: 10px; border:2px solid #b88e2f;">Show more</button>
+</div>
+</div> <br> <br>
+<!-------------------CAROUSAL ------------------------------------->
+<div class="room-section"style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap;">
+<div class="D-button" style="width: 700px; padding-left: 329px;">
+  <h4 style="font-size: 42px; font-weight: bold;">50+ Beautiful rooms inspiration</h4>
+  <p style="font-size: 19px; font-weight: lighter;">Our designer already made a lot of beautiful prototype 
+      of rooms that inspire you
+</p>
+  <button class="d-d" style="width: 250px; padding: 10px; border:2px solid #b88e2f; background-color: #B88E2F;">Show more</button>
+</div>
+
+
+<div class=" CAROUSAL bd-example m-0 border-0 me-5"  > <div id="carouselExampleControlsNoTouching" class="carousel slide" data-bs-touch="false">
+  <div class="carousel-inner">
+    <div class="carousel-item active">
+      <div style="display: flex; gap: 25px;">
+        <img class="pic1" src="./assets/Rectangle 24.png" alt="" style="width: 35%; object-fit: cover; height: 330px;">
+
+        <img class="pic2" src="./assets/Rectangle 25.png" alt="" style="width: 65%; object-fit: cover; height: 430px;">
+
+      </div>
+    </div>
+    <div class="carousel-item">
+            <div style="display: flex; gap: 25px;">
+        <img class="pic1"  src="./assets/Rectangle 24.png" alt="" style="width: 35%; object-fit: cover; height: 330px;">
+
+        <img class="pic2" src="./assets/Images (4).png" alt="" style="width:65%; object-fit: cover; height: 430px;">
+
+      </div>
+    </div>
+     </div> 
+  <button class=" carousel-control-prev" type="button" data-bs-target="#carouselExampleControlsNoTouching" data-bs-slide="prev">
+    <span class="carousel-control-prev-icon btn btn-primary" aria-hidden="true"></span>
+    <span class="visually-hidden">Previous</span>
+  </button>
+  <button class=" btn-secondar carousel-control-next" type="button" data-bs-target="#carouselExampleControlsNoTouching" data-bs-slide="next">
+    <span class="carousel-control-next-icon btn btn-primary" aria-hidden="true"></span>
+    <span class="visually-hidden">Next</span>
+  </button>
+</div> </div> </div>  <br> <br>
+
+<!-------------------CAROUSAL END -------------------------------------->
+<div style="text-align: center;">
+  <h6>Share your setup with</h6>
+  <h1 style="font-weight: bolder;">#FuniroFurniture</h1>
+</div> <br> <br>
+
+<!---------------------BEBTRI GRID-------------------------------->
+
+<section class="bento">
+<div class="inner-part ">
+
+    <!-- CARD 1 -->
+    <div class="card card1">
+        <img src="./assets/Rectangle 40.png" alt="">
+    </div>
+
+    <!-- CARD 2 -->
+    <div class="card card2">
+        <img src="./assets/Rectangle 38.png" alt="">
+    </div>
+
+    <!-- CARD 3 -->
+    <div class="card card3">
+        <img src="./assets/Mask Group.png" alt="">
+    </div>
+
+    <!-- CARD 4 -->
+    <div class="card card4">
+        <img src="./assets/Rectangle 41 (1).png" alt="">
+    </div>
+
+    <!-- CARD 5 -->
+    <div class="card card5">
+        <img src="./assets/Rectangle 45.png" alt="">
+    </div>
+
+    <!-- CARD 6 -->
+    <div class="card card6">
+        <img src="./assets/Images (4).png" alt="">
+    </div>
+
+    <!-- CARD 7 -->
+    <div class="card card7">
+        <img src="./assets/Rectangle 44.png" alt="">
+    </div>
+
+    <!-- CARD 8 -->
+    <div class="card card8">
+        <img src="./assets/Rectangle 37.png" alt="">
+    </div>
+
+</div>
+
+</div>
+
+</section>
+
+</div></div>    
+
+</div> </div></div>
+     <!-- -----------------BEBTRI GRID END-------------------------->
+
+<!--------------FOOTER------------------------------------->
+<div class="footer  container" > <footer class="">
+  <div class="row justify-content-center text-center">
+<div class="col-md-3">
+        <h1>Funiro.</h1>
+        <p>
+          400 University Drive Suite 200 Coral 
+          Gables, FL 
+          33134 USA
+        </p>
+      </div>
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="list p-0 text-dark text-decoration-none">Home</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="nav-link p-0 text-dark">Blog</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="checkout.html" target="checkout.html" class="list p-0 text-dark text-decoration-none">Checkout</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="nav-link p-0 text-dark">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.htm" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+    </ul>
+</div>
+
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="nav-link p-0 text-dark">Home</a>
+        </li>
+
+        <li class="nav-item mb-2">
+            <a href="singleproduct.html" target="singleproduct.html" class="list p-0 text-dark text-decoration-none">Single Product</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.html" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="list p-0 text-dark text-decoration-none">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="list p-0 text-dark text-decoration-none">Blog</a>
+        </li>
+    </ul>
+</div>
+    <div class="col md-4 -md-3" >  <h5 style="font-weight: lighter;"> newsletter</h5>  <div class="d-flex flex-column flex-sm-row w-100 gap-4"> <p style=" font-weight:lighter; font-size: 25px;  text-decoration: underline;"> Enter your email </p>
+  <p style="text-decoration: underline; font-weight:lighter; font-size: 25px; "> Subcription</p> </div>  </div> </div>  </div> 
+  <div class="col-md-5 offset-md-1 mb-3">
+
+  <div class=" bottom-line  d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+     <p>© 2025 Company, Inc. All rights reserved.</p>
+
+ <ul class="list-unstyled d-flex"> <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li> <li class="ms-3">
+  <a class="link-body-emphasis" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#facebook"></use></svg></a></li> </ul> </div> </footer> </div>----->
+
+<!--------------FOOTER END------------------------------------->
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  </body>
+</html>  

@@ -1,0 +1,612 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+            <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+    *{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+ ::-webkit-scrollbar{
+    display: none;
+}
+ 
+body{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+   
+a{
+   text-decoration:none !important;
+}
+
+
+
+.bottom-line{
+  border-top: 1px solid #ccc;
+  width: 1400px;  
+  margin: auto;
+  padding-top: 20px;
+}
+
+
+
+@media(max-width:650px) {
+
+   .h1{
+        font-size:32px !important;
+    }
+
+    h2{
+        font-size:22px !important;
+    }
+
+    p{
+        font-size:16px !important;
+        line-height:24px !important;
+    }
+
+    input,
+    textarea{
+        width:100% !important;
+        font-size:16px !important;
+    }
+
+    button{
+        width:100% !important;
+    }
+
+
+}
+
+@media (max-width:766px){
+  .footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transform: scale(0.7);
+    padding-left: 0px;
+  }
+.list {
+  display: block;
+    justify-content: center;
+    align-items: center;
+
+
+}
+
+}
+
+
+
+
+@media(max-width:992px){
+
+    .brand-section{
+        padding: 20px 10px !important;
+        height: auto !important;
+
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center !important;
+        align-items: center;
+        gap: 20px;
+    }
+
+    .brand-section img{
+        width: 120px;
+        height: auto;
+        object-fit: contain;
+    }
+}
+
+
+
+@media (max-width:992px){
+.nav-item{
+    display:none !important;
+  }
+  .box {
+    display:none !important;
+  }
+}
+
+
+.brand-section{
+    padding: 20px 30px;
+    background-color: antiquewhite;
+    width: 100%;
+    min-height: 100px;
+    
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.brand-section img{
+    max-width: 120px;
+    width: 100%;
+    height: auto;
+}
+
+.footer-container{
+    width: 100%;
+    padding: 40px 20px;
+}
+
+.footer-container ul{
+    padding-left: 0;
+}
+
+.footer-container li{
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+.footer-container a{
+    text-decoration: none;
+}
+
+.bottom-line{
+    width: 100%;
+}
+
+
+
+@media (max-width:992px){
+
+    .brand-section{
+        justify-content: center;
+        height: auto;
+        gap: 30px;
+        padding: 25px 15px;
+    }
+
+    .brand-section img{
+        max-width: 90px;
+    }
+
+    .footer-container{
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .footer-container .row{
+        gap: 30px;
+    }
+
+    .footer-container h1{
+        font-size: 30px;
+    }
+
+    .footer-container h5{
+        margin-bottom: 15px;
+    }
+
+    .footer-container p{
+        font-size: 16px !important;
+    }
+
+    .footer-container .d-flex{
+        align-items: center;
+        justify-content: center;
+    }
+
+    .bottom-line{
+        flex-direction: column !important;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .bottom-line ul{
+        justify-content: center;
+    }
+}
+
+
+
+@media (max-width:576px){
+
+    .brand-section img{
+        max-width: 70px;
+    }
+
+    .footer-container h1{
+        font-size: 26px;
+    }
+
+    .footer-container p{
+        font-size: 14px !important;
+    }
+
+    .footer-container .d-flex{
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+}
+
+
+.list{
+    list-style: none;
+}
+
+
+
+
+</style>
+
+</head>
+<body>
+      <!-------------------------NAV Start-------------------------------------------------->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container ms-5">
+    <img src="./assets/Frame 168.png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="padding-left: 400px;">
+      <ul class="navbar-nav me-5 gap-5 mb-2 mb-lg-0" style="display: flex; align-items: end; flex-wrap: nowrap; font-size: 20px;">
+        <li class="nav-item">
+          <a class="list p-0 text-dark text-decoration-none"      href="./index.html" target="./index.html">Home</a>
+
+        </li>
+        <li class="nav-item">
+          <a  class="list p-0 text-dark text-decoration-none" href="./shop.html" target="./shop.html">Shop</a>
+        </li>
+                <li class="nav-item">
+     <a    class="list p-0 text-dark text-decoration-none"  href="./file.html" target="file.html">About</a>
+
+        </li>
+        <li class="nav-item">
+                    <a    class="list p-0 text-dark text-decoration-none"     href="./Contact.html" target="./Contact.html">Contact</a>
+
+        </li>
+
+      </ul>
+    </div>
+  </div>
+            <form class="box d-flex me-5  gap-4" role="search" style="display: flex; align-items: end; justify-items: end; font-size: 22px; ">
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-cart-arrow-down"></i>
+      </form>
+</nav>
+
+
+
+<!-------------------------NAV END--------------------------------------------------->
+
+        <!-------------------------NAV Start-------------------------------------------------->
+<!-------------------------HERO START--------------------------------------------------->
+ <div class="text" style="display: flex; position: relative; justify-content: center; text-align: center; align-items: center; ">
+    <img src="./assets/rectangle-1.png" alt="" width="100%">
+<div style=" position: absolute;">
+    <h1 style="font-weight: bolder;" >Contact</h1>  
+    <h3>Home  >  Contact </h3>
+ </div>
+ </div> <br>
+<!-------------------------HERO END-------------------------------------------------->
+<div style="text-align: center;">
+<h4 style="font-weight: bold;">Get In Touch With Us</h4>
+<p style="font-weight: lighter;">For More Information About Our Product & Services. Please Feel Free To Drop Us An Email.  <br>Our Staff Always Be There To Help You Out. Do Not Hesitate!</p>
+</div> <br> <br>
+
+
+
+    <div style=" display:flex;   justify-content:center;
+  gap:100px;  flex-wrap:wrap; align-items:flex-start;">
+
+      <div style="width:280px;">
+
+        <div style=" display:flex; gap:20px; margin-bottom:45px;  ">
+          <div style="font-size:28px;">     <i style="font-weight: bold; font-size: 30px;"  class="fa-solid fa-location-dot"></i>
+</div>
+
+          <div>
+            <h2 style="
+              margin:0 0 10px;
+              font-size:30px;
+              color:#111;
+            ">
+              Address
+            </h2>
+
+            <p style="
+              margin:0;
+              color:#333;
+              line-height:30px;
+              font-size:20px;
+            ">
+              236 5th SE Avenue, New <br>
+              York NY10000, United <br>
+              States
+            </p>
+          </div>
+        </div>
+
+        <div style="
+          display:flex;
+          gap:20px;
+          margin-bottom:45px;
+        ">
+          <div style="font-size:28px;">   <i   style="font-weight: bold; font-size: 30px;"   class="fa-solid fa-phone"></i>
+</div>
+
+          <div>
+            <h2 style="
+              margin:0 0 10px;
+              font-size:30px;
+              color:#111;
+            ">
+              Phone
+            </h2>
+
+            <p style="
+              margin:0;
+              color:#333;
+              line-height:30px;
+              font-size:20px;
+            ">
+              Mobile: +(84) 546-6789 <br>
+              Hotline: +(84) 456-6789
+            </p>
+          </div>
+        </div>
+
+        <div style="
+          display:flex;
+          gap:20px;
+        ">
+          <div style="font-size:28px;">    <i  style="font-weight: bold; font-size: 30px;"  class="fa-regular fa-clock"></i>
+</div>
+
+          <div>
+            <h2 style="
+              margin:0 0 10px;
+              font-size:30px;
+              color:#111;
+            ">
+              Working Time
+            </h2>
+
+            <p style="
+              margin:0;
+              color:#333;
+              line-height:30px;
+              font-size:20px;
+            ">
+              Monday–Friday: 9:00 - 22:00 <br>
+              Saturday–Sunday: 9:00 - 21:00
+            </p>
+          </div>
+        </div>
+
+      </div> 
+
+      <!-- RIGHT SIDE FORM -->
+     <div style="width:500px;">
+
+        <div style="margin-bottom:30px;">
+          <label style="
+            display:block;
+            margin-bottom:12px;
+            font-size:18px;
+            font-weight:bold;
+            color:#111;
+          ">
+            Your name
+          </label>
+
+          <input type="text" placeholder="Abc"
+            style="
+              width:100%;
+              height:70px;
+              border:1px solid #ccc;
+              border-radius:12px;
+              padding:0 20px;
+              font-size:18px;
+              outline:none;
+              box-sizing:border-box;
+              background:white;
+            ">
+        </div>
+
+        <div style="margin-bottom:30px;">
+          <label style="
+            display:block;
+            margin-bottom:12px;
+            font-size:18px;
+            font-weight:bold;
+            color:#111;
+          ">
+            Email address
+          </label>
+
+          <input type="email" placeholder="Abc@def.com"
+            style="
+              width:100%;
+              height:70px;
+              border:1px solid #ccc;
+              border-radius:12px;
+              padding:0 20px;
+              font-size:18px;
+              outline:none;
+              box-sizing:border-box;
+              background:white;
+            ">
+        </div>
+
+        <div style="margin-bottom:30px;">
+          <label style="
+            display:block;
+            margin-bottom:12px;
+            font-size:18px;
+            font-weight:bold;
+            color:#111;
+          ">
+            Subject
+          </label>
+
+          <input type="text" placeholder="This is an optional"
+            style="
+              width:100%;
+              height:70px;
+              border:1px solid #ccc;
+              border-radius:12px;
+              padding:0 20px;
+              font-size:18px;
+              outline:none;
+              box-sizing:border-box;
+              background:white;
+            ">
+        </div>
+
+        <div style="margin-bottom:35px;">
+          <label style="
+            display:block;
+            margin-bottom:12px;
+            font-size:18px;
+            font-weight:bold;
+            color:#111;
+          ">
+            Message
+          </label>
+
+          <textarea placeholder="Hi! i'd like to ask about"
+            style="
+              width:100%;
+              height:150px;
+              border:1px solid #ccc;
+              border-radius:12px;
+              padding:20px;
+              font-size:18px;
+              outline:none;
+              resize:none;
+              box-sizing:border-box;
+              background:white;
+            "></textarea>
+        </div>
+
+        <button style="
+          width:220px;
+          height:65px;
+          background:#b88a28;
+          border:none;
+          border-radius:10px;
+          color:white;
+          font-size:18px;
+          cursor:pointer;
+        ">
+          Submit
+        </button>
+
+      </div>
+
+    </div> <br><br>
+
+
+
+
+<!--------------------bar start --------------------------->
+<div  class="brand-section"   style=" padding: 30px; background-color: antiquewhite; width: 100%;  height: 100px; display: flex; align-items: center; justify-content: space-between;">
+    <img src="./assets/Frame-5.png" alt="">
+    <img src="./assets/Frame-19.png" alt="">
+    <img src="./assets/Frame-2.png" alt="">
+    <img src="./assets/Fram-4.png" alt="">
+</div>  <br> <br>
+<!--------------------bar end--------------------------->
+<!--------------FOOTER------------------------------------->
+<div class="footer  container" > <footer class="">
+  <div class="row justify-content-center text-center">
+<div class="col-md-3">
+        <h1>Funiro.</h1>
+        <p>
+          400 University Drive Suite 200 Coral 
+          Gables, FL 
+          33134 USA
+        </p>
+      </div>
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="list p-0 text-dark text-decoration-none">Home</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="nav-link p-0 text-dark">Blog</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="checkout.html" target="checkout.html" class="list p-0 text-dark text-decoration-none">Checkout</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="nav-link p-0 text-dark">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.htm" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+    </ul>
+</div>
+
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="nav-link p-0 text-dark">Home</a>
+        </li>
+
+        <li class="nav-item mb-2">
+            <a href="singleproduct.html" target="singleproduct.html" class="list p-0 text-dark text-decoration-none">Single Product</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.html" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="list p-0 text-dark text-decoration-none">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="list p-0 text-dark text-decoration-none">Blog</a>
+        </li>
+    </ul>
+</div>
+    <div class="col md-4 -md-3" >  <h5 style="font-weight: lighter;"> newsletter</h5>  <div class="d-flex flex-column flex-sm-row w-100 gap-4"> <p style=" font-weight:lighter; font-size: 25px;  text-decoration: underline;"> Enter your email </p>
+  <p style="text-decoration: underline; font-weight:lighter; font-size: 25px; "> Subcription</p> </div>  </div> </div>  </div> 
+  <div class="col-md-5 offset-md-1 mb-3">
+
+  <div class=" bottom-line  d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+     <p>© 2025 Company, Inc. All rights reserved.</p>
+
+ <ul class="list-unstyled d-flex"> <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li> <li class="ms-3">
+  <a class="link-body-emphasis" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#facebook"></use></svg></a></li> </ul> </div> </footer> </div>----->
+
+<!--------------FOOTER END------------------------------------->
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+
+
+</body>
+</html>

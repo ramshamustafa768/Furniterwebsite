@@ -1,0 +1,1125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+        <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+     <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+    <style>
+        *{
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  scrollbar-width: none;
+}
+ ::-webkit-scrollbar{
+    display: none;
+}
+ 
+body{
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+
+.bottom-line{
+  border-top: 1px solid #ccc;
+  width: 1400px;  
+  margin: auto;
+  padding-top: 20px;
+}
+
+
+a{
+   text-decoration:none !important;
+}
+
+
+@media (max-width:992px){
+.nav-item{
+    display:none !important;
+  }
+  .box {
+    display:none !important;
+  }
+}
+
+
+@media (max-width:1033px){
+.nav-item{
+    display:none !important;
+  }
+  .box {
+    display:none !important;
+  }
+}
+.text img{
+    width: 100%;
+    height: auto;
+    display: block;
+    object-fit: cover;
+}
+
+
+
+@media (max-width:500px) {
+ .text h1   {      
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+        font-size: 15px;
+    }
+
+     .text h3   {      
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 90px;
+        font-size: 15px;
+    }
+    
+
+}
+
+@media(max-width:800px){
+
+    .main-bar{
+        flex-direction: column;
+        align-items: flex-start !important;
+        height: auto !important;
+        padding: 10px 10px;
+        gap: 15px;
+    }
+        .bar-1 img{
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    .bar-2 button{
+        padding: 8px 12px !important;
+
+    }
+
+    .bar-1 p{
+        font-size: 9px;
+        font-weight: 200;
+        margin: 0;
+    }
+
+        .bar-1 img{
+        width: 20px !important;
+        height: 20px !important;
+    }
+
+    .bar-2 button{
+        padding: 8px 12px !important;
+    }
+
+        .bar-1 p{
+        font-size: 10px;
+        font-weight: 200;
+        margin: 0;
+    }
+
+
+
+    }
+
+
+@media(max-width:400px){
+
+    body{
+        overflow-x: hidden;
+    }
+
+    .text{
+        width: 100%;
+        overflow: hidden;
+    }
+
+    .text img{
+        width: 100% !important;
+        height: 150px !important;
+        object-fit: cover;
+        display: block;
+    }
+
+    .main-bar{
+        width: 100% !important;
+        flex-direction: column;
+        align-items: flex-start !important;
+        height: auto !important;
+
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .bar-1,
+    .bar-2{
+        width: 100%;
+        margin-left: 0 !important;
+        margin-right: 0 !important;
+
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px !important;
+    }
+
+    .bar-1{
+        margin-top: 10px !important;
+    }
+
+    .bar-2{
+        margin-top: 0 !important;
+        justify-content: flex-start !important;
+    }
+
+    .bar-1 img{
+        width: 16px !important;
+        height: 16px !important;
+    }
+
+    .bar-1 h5,
+    .bar-2 h5{
+        font-size: 13px;
+        margin: 0;
+    }
+
+    .bar-1 p{
+        font-size: 10px;
+        margin: 0;
+    }
+
+    .bar-2 button{
+        padding: 5px 8px !important;
+        font-size: 11px;
+    }
+}
+
+
+
+@media (max-width:992px){
+
+    .brand-section{
+        justify-content: center;
+        height: auto;
+        gap: 30px;
+        padding: 25px 15px;
+    }
+
+    .brand-section img{
+        max-width: 90px;
+    }
+
+    .footer-container{
+        padding: 30px 15px;
+        text-align: center;
+    }
+
+    .footer-container .row{
+        gap: 30px;
+    }
+
+    .footer-container h1{
+        font-size: 30px;
+    }
+
+    .footer-container h5{
+        margin-bottom: 15px;
+    }
+
+    .footer-container p{
+        font-size: 16px !important;
+    }
+
+    .footer-container .d-flex{
+        align-items: center;
+        justify-content: center;
+    }
+
+    .bottom-line{
+        flex-direction: column !important;
+        text-align: center;
+        gap: 15px;
+    }
+
+    .bottom-line ul{
+        justify-content: center;
+    }
+    .bottom-line {
+      display: none !important;
+    }
+}
+
+
+
+@media (max-width:576px){
+
+    .brand-section img{
+        max-width: 70px;
+    }
+
+    .footer-container h1{
+        font-size: 26px;
+    }
+
+    .footer-container p{
+        font-size: 14px !important;
+    }
+
+    .footer-container .d-flex{
+        flex-direction: column !important;
+        gap: 10px !important;
+    }
+}
+
+
+.list{
+    list-style: none;
+}
+
+
+
+    </style>
+
+</head>
+<body>
+    <!-------------------------NAV Start-------------------------------------------------->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container ms-5">
+    <img src="./assets/Frame 168.png" alt="">
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent" style="padding-left: 400px;">
+      <ul class="navbar-nav me-5 gap-5 mb-2 mb-lg-0" style="display: flex; align-items: end; flex-wrap: nowrap; font-size: 20px;">
+        <li class="nav-item">
+          <a class="list p-0 text-dark text-decoration-none"   href="./index.html" target="./index.html">Home</a>
+
+        </li>
+        <li class="nav-item">
+          <a  class="list p-0 text-dark text-decoration-none" href="./shop.html" target="./shop.html">Shop</a>
+        </li>
+                <li class="nav-item">
+     <a    class="list p-0 text-dark text-decoration-none"  href="./file.html" target="file.html">About</a>
+
+        </li>
+        <li class="nav-item">
+                    <a    class="list p-0 text-dark text-decoration-none"     href="./Contact.html" target="./Contact.html">Contact</a>
+
+        </li>
+
+      </ul>
+    </div>
+  </div>
+            <form class="box d-flex me-5  gap-4" role="search" style="display: flex; align-items: end; justify-items: end; font-size: 22px; ">
+                <i class="fa-solid fa-user"></i>
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <i class="fa-regular fa-heart"></i>
+                <i class="fa-solid fa-cart-arrow-down"></i>
+      </form>
+</nav>
+
+
+
+<!-------------------------NAV END--------------------------------------------------->
+
+<!-------------------------HERO START--------------------------------------------------->
+ <div class="text" style="display: flex; position: relative; justify-content: center; text-align: center; align-items: center;">
+    <img src="./assets/rectangle-1.png" alt="">
+<div style=" position: absolute;">
+    <h1 style="font-weight: bolder;" >Shop</h1>  
+    <h3>Home  >  shop  </h3>
+ </div>
+ </div>
+<!-------------------------HERO END-------------------------------------------------->
+<!-------------------------main bar-------------------------------------------------->
+
+<div class="main-bar" style=" background-color: antiquewhite; width: 100%;  height: 80px; display: flex; align-items: start;">
+    <div class="bar-1  ms-5" style="margin-top: 22px; display: flex; gap: 40px;">
+            <img src="./assets/system-uicons_filtering.png" alt=""  width="30px" height="30px">
+         <h5>Filter</h5>
+    <img src="./assets/Vector-(1).png" alt="" width="20px" height="25px">
+    <img src="./assets/Vecto- (2).png" alt=""  width="20px" height="25px">
+    <p>Showing 1–16 of 32 results</p>
+</div>
+<div  class=" bar-2 me-5" style="display: flex; justify-content: end; align-items: end; gap: 20px;  margin-top: 22px;    margin-left:auto; ">
+    <h5>Show</h5>
+    <button style="padding: 10px; border: none; background-color: #FFFFFF;">16</button>
+    <h5>Short by</h5>
+    <button style="padding: 10px; width: 100px; font-weight: lighter; border: none; background-color: #FFFFFF;">Default</button>
+
+</div>
+</div> <br> <br>
+<!-------------------------main bar end-------------------------------------------------->
+
+<!-------------------------CARD section start-------------------------------------------------->
+
+
+  <div style="display:flex; gap:25px; justify-content:center; flex-wrap:wrap;">
+
+    <!-- CARD 1 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/image 6.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 2 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="assets/Images (1).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 3 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -50%
+      </div>
+
+      <img src="./assets/Images (5).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Lolito</h2>
+
+        <p style="color:gray;">
+          Luxury big sofa
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 7.000.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 14.000.000
+        </span>
+      </div>
+    </div>
+
+    <!-- CARD 4 -->
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#00c4a7;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        New
+      </div>
+
+      <img src="./assets/Images (3).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Respira</h2>
+
+        <p style="color:gray;">
+          Outdoor bar table and stool
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 500.000
+        </span>
+      </div>
+    </div>     
+        <!-- CARD 5 -->
+
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (2).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 6 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 7 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (4).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 8 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Mask Group.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+
+
+
+
+        <!-- CARD 5 -->
+
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (2).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 6 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 7 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (4).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 8 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Mask Group.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+
+        <!-- CARD 5 -->
+
+    <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (2).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 6 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 7 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Images (4).png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+            <!-- CARD 8 -->
+
+        <div style="width:360px; background:white; position:relative; overflow:hidden;">
+
+      <div style="
+      position:absolute;
+      top:15px;
+      right:15px;
+      background:#ff6b6b;
+      color:white;
+      width:50px;
+      height:50px;
+      border-radius:50%;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      font-weight:bold;">
+        -30%
+      </div>
+
+      <img src="./assets/Mask Group.png"
+      style="width:100%; height:280px; object-fit:cover;">
+
+      <div style="padding:18px;">
+        <h2 style="margin:0; font-size:28px;">Syltherine</h2>
+
+        <p style="color:gray;">
+          Stylish cafe chair
+        </p>
+
+        <span style="font-size:24px; font-weight:bold;">
+          Rp 2.500.000
+        </span>
+
+        <span style="
+        color:gray;
+        text-decoration:line-through;
+        margin-left:10px;">
+          Rp 3.500.000
+        </span>
+      </div>
+    </div>
+ </div> <br>
+</div> <br>
+<!--------------------bar start --------------------------->
+<div  class="brand-section"   style=" padding: 30px; background-color: antiquewhite; width: 100%;  height: 100px; display: flex; align-items: center; justify-content: space-between;">
+    <img src="./assets/Frame-5.png" alt="">
+    <img src="./assets/Frame-19.png" alt="">
+    <img src="./assets/Frame-2.png" alt="">
+    <img src="./assets/Fram-4.png" alt="">
+</div>  <br> <br>
+<!--------------------bar end--------------------------->
+<!--------------FOOTER------------------------------------->
+<div class="footer  container" > <footer class="">
+  <div class="row justify-content-center text-center">
+<div class="col-md-3">
+        <h1>Funiro.</h1>
+        <p>
+          400 University Drive Suite 200 Coral 
+          Gables, FL 
+          33134 USA
+        </p>
+      </div>
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="list p-0 text-dark text-decoration-none">Home</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="nav-link p-0 text-dark">Blog</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="checkout.html" target="checkout.html" class="list p-0 text-dark text-decoration-none">Checkout</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="nav-link p-0 text-dark">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.htm" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+    </ul>
+</div>
+
+<div class="col-6 col-md-2 mb-3">
+    <h5>Linking</h5>
+
+    <ul class="list flex-column">
+        <li class="list mb-2">
+            <a href="index.html" target="index.html" class="nav-link p-0 text-dark">Home</a>
+        </li>
+
+        <li class="nav-item mb-2">
+            <a href="singleproduct.html" target="singleproduct.html" class="list p-0 text-dark text-decoration-none">Single Product</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="shop.html" target="shop.html" class="list p-0 text-dark text-decoration-none">Shop</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./Contact.html" target="Contact.html" class="list p-0 text-dark text-decoration-none">Contact</a>
+        </li>
+
+        <li class="list mb-2">
+            <a href="./file.html" target="file.html" class="list p-0 text-dark text-decoration-none">Blog</a>
+        </li>
+    </ul>
+</div>
+    <div class="col md-4 -md-3" >  <h5 style="font-weight: lighter;"> newsletter</h5>  <div class="d-flex flex-column flex-sm-row w-100 gap-4"> <p style=" font-weight:lighter; font-size: 25px;  text-decoration: underline;"> Enter your email </p>
+  <p style="text-decoration: underline; font-weight:lighter; font-size: 25px; "> Subcription</p> </div>  </div> </div>  </div> 
+  <div class="col-md-5 offset-md-1 mb-3">
+
+  <div class=" bottom-line  d-flex flex-column flex-sm-row justify-content-between py-4 my-4 border-top">
+     <p>© 2025 Company, Inc. All rights reserved.</p>
+
+ <ul class="list-unstyled d-flex"> <li class="ms-3"><a class="link-body-emphasis" href="#" aria-label="Instagram"><svg class="bi" width="24" height="24"><use xlink:href="#instagram"></use></svg></a></li> <li class="ms-3">
+  <a class="link-body-emphasis" href="#" aria-label="Facebook"><svg class="bi" width="24" height="24" aria-hidden="true"><use xlink:href="#facebook"></use></svg></a></li> </ul> </div> </footer> </div>----->
+
+<!--------------FOOTER END------------------------------------->
+
+   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>
